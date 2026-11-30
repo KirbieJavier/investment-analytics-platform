@@ -1,0 +1,51 @@
+fund_id,fund_name,strategy,vintage_year,region,commitment
+F001,Alpha Growth Fund,Private Equity,2021,North America,10000000
+F002,Beta Infrastructure Fund,Infrastructure,2022,Europe,15000000
+F003,Gamma Technology Fund,Venture Capital,2023,Asia,8000000
+F004,Delta Credit Fund,Private Credit,2020,Middle East,12000000
+F005,Epsilon Real Estate Fund,Real Estate,2019,Europe,20000000
+F006,Northstar Buyout Partners I,Private Equity,2018,North America,28000000
+F007,Meridian Infrastructure Fund II,Infrastructure,2019,Europe,32000000
+F008,Cedar Ridge Ventures III,Venture Capital,2021,North America,14000000
+F009,Orion Direct Lending Fund,Private Credit,2020,Europe,24000000
+F010,Harborview Property Fund II,Real Estate,2017,Asia,35000000
+F011,Summit Mid-Market Equity Fund,Private Equity,2020,Europe,26000000
+F012,Atlas Renewables Fund I,Infrastructure,2021,Middle East,30000000
+F013,Bluewater Digital Ventures,Venture Capital,2022,Asia,12000000
+F014,Stonebridge Credit Opportunities,Private Credit,2019,North America,22000000
+F015,Crescent Logistics Property Fund,Real Estate,2020,Middle East,27000000
+F016,Redwood Consumer Partners,Private Equity,2018,North America,31000000
+F017,Horizon Transport Infrastructure,Infrastructure,2020,Asia,29000000
+F018,Pioneer HealthTech Ventures,Venture Capital,2023,Europe,10000000
+F019,Oakmont Senior Loan Fund,Private Credit,2021,Europe,25000000
+F020,Silverline Urban Property Fund,Real Estate,2019,North America,33000000
+F021,Falcon Industrial Partners II,Private Equity,2019,Middle East,30000000
+F022,Greenfield Utilities Fund,Infrastructure,2018,Europe,36000000
+F023,Aurora FinTech Ventures II,Venture Capital,2022,North America,13000000
+F024,Ironwood Special Situations Credit,Private Credit,2018,Asia,21000000
+F025,Palm Grove Hospitality Fund,Real Estate,2021,Middle East,24000000
+F026,Everest Business Services Fund,Private Equity,2021,Asia,23000000
+F027,Coastal Energy Infrastructure II,Infrastructure,2019,North America,34000000
+F028,Nova Enterprise Software Ventures,Venture Capital,2023,Europe,11000000
+F029,Westbridge Private Debt Fund,Private Credit,2020,North America,28000000
+F030,Metropolitan Residential Fund,Real Estate,2018,Europe,37000000
+F031,Sapphire Healthcare Partners,Private Equity,2020,Asia,27000000
+F032,Terra Water Infrastructure Fund,Infrastructure,2022,Middle East,26000000
+F033,Vantage ClimateTech Ventures,Venture Capital,2023,North America,9000000
+F034,Granite Asset-Backed Credit Fund,Private Credit,2019,Europe,23000000
+F035,Beacon Commercial Property Fund,Real Estate,2020,Asia,31000000
+F036,Keystone Manufacturing Partners,Private Equity,2017,Europe,34000000
+F037,Sunrise Digital Infrastructure Fund,Infrastructure,2021,Asia,38000000
+F038,Lighthouse Consumer Ventures,Venture Capital,2022,Middle East,10000000
+F039,Ridgeway Mezzanine Fund,Private Credit,2018,North America,20000000
+F040,Marina Mixed-Use Property Fund,Real Estate,2021,Middle East,29000000
+F041,Frontier Education Partners,Private Equity,2022,North America,18000000
+F042,Equinox Mobility Infrastructure,Infrastructure,2020,Europe,33000000
+F043,Cloudpeak AI Ventures I,Venture Capital,2024,Asia,8000000
+F044,Longview Corporate Credit Fund,Private Credit,2021,Europe,26000000
+F045,Willow Retail Property Fund,Real Estate,2019,North America,28000000
+F046,Bridgepoint Food & Agriculture Fund,Private Equity,2020,Middle East,25000000
+F047,Nexus Communications Infrastructure,Infrastructure,2022,North America,35000000
+F048,Catalyst Robotics Ventures,Venture Capital,2024,Europe,7000000
+F049,Parklane Opportunistic Credit Fund,Private Credit,2022,Asia,19000000
+F050,Sandstone Industrial Property Fund,Real Estate,2021,Middle East,32000000
