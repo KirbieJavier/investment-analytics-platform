@@ -1,0 +1,64 @@
+version: 2
+
+models:
+
+  - name: stg_funds
+    columns:
+
+      - name: fund_id
+        data_tests:
+          - not_null
+          - unique
+
+      - name: commitment
+        data_tests:
+          - not_null
+
+
+  - name: stg_cashflows
+    columns:
+
+      - name: transaction_id
+        data_tests:
+          - not_null
+          - unique
+
+      - name: fund_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_funds')
+                field: fund_id
+
+      - name: transaction_type
+        data_tests:
+          - accepted_values:
+              arguments:
+                values:
+                  - Contribution
+                  - Distribution
+
+      - name: amount
+        data_tests:
+          - not_null
+
+
+  - name: stg_valuations
+    columns:
+
+      - name: fund_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_funds')
+                field: fund_id
+
+      - name: valuation_date
+        data_tests:
+          - not_null
+
+      - name: nav
+        data_tests:
+          - not_null

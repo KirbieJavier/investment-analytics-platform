@@ -1,0 +1,58 @@
+version: 2
+
+models:
+
+  - name: fct_fund_performance
+    description: "Current performance snapshot for each investment fund."
+
+    columns:
+
+      - name: fund_id
+        data_tests:
+          - not_null
+          - unique
+
+      - name: fund_name
+        data_tests:
+          - not_null
+
+      - name: commitment
+        data_tests:
+          - not_null
+
+      - name: contributions
+        data_tests:
+          - not_null
+
+      - name: distributions
+        data_tests:
+          - not_null
+
+      - name: nav
+        data_tests:
+          - not_null
+
+      - name: valuation_date
+        data_tests:
+          - not_null
+
+  - name: fct_portfolio_history
+    description: "Quarterly historical NAV for each investment fund."
+
+    columns:
+
+      - name: fund_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_funds')
+                field: fund_id
+
+      - name: valuation_date
+        data_tests:
+          - not_null
+
+      - name: nav
+        data_tests:
+          - not_null

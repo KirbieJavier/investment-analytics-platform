@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: raw
+    database: investment_analytics
+    schema: public
+
+    tables:
+      - name: funds
+      - name: cashflows
+      - name: valuations
